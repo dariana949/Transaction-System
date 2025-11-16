@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Transaction System", "Transaction System\Transaction System.csproj", "{E425250F-1D77-47C6-8CD2-1DC409015333}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tests", "AccountManager.Tests\Tests.csproj", "{5BD584E7-00B7-4F63-8A0C-F9ADC56B6AE3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E425250F-1D77-47C6-8CD2-1DC409015333}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E425250F-1D77-47C6-8CD2-1DC409015333}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E425250F-1D77-47C6-8CD2-1DC409015333}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E425250F-1D77-47C6-8CD2-1DC409015333}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5BD584E7-00B7-4F63-8A0C-F9ADC56B6AE3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5BD584E7-00B7-4F63-8A0C-F9ADC56B6AE3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5BD584E7-00B7-4F63-8A0C-F9ADC56B6AE3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5BD584E7-00B7-4F63-8A0C-F9ADC56B6AE3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {833B676C-C902-4CDE-8C43-D62090799AB9}
+	EndGlobalSection
+EndGlobal
